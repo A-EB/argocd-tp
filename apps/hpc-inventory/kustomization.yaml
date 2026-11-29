@@ -1,0 +1,1 @@
+resources: [crd.yaml, node001.yaml, node002.yaml]

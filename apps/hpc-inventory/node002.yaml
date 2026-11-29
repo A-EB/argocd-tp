@@ -1,0 +1,4 @@
+apiVersion: hpc.example.com/v1alpha1
+kind: ComputeNode
+metadata: {name: node002}
+spec: {bmcAddress: 10.0.0.12, role: compute, firmwareVersion: "2.4.1"}
